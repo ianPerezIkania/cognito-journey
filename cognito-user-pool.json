@@ -1,0 +1,31 @@
+{
+  "PoolName": "sycyg-user-pool",
+  "Policies": {
+    "PasswordPolicy": {
+      "MinimumLength": 8,
+      "RequireUppercase": true,
+      "RequireLowercase": true,
+      "RequireNumbers": true,
+      "RequireSymbols": false
+    }
+  },
+  "UsernameAttributes": [
+    "email"
+  ],
+  "AutoVerifiedAttributes": [
+    "email"
+  ],
+  "MfaConfiguration": "OFF",
+  "AdminCreateUserConfig": {
+    "AllowAdminCreateUserOnly": true,
+    "UnusedAccountValidityDays": 7
+  },
+  "Schema": [
+    {
+      "Name": "email",
+      "AttributeDataType": "String",
+      "Mutable": true,
+      "Required": true
+    }
+  ]
+}
