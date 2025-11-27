@@ -71,3 +71,12 @@ export default defineConfig([
   },
 ])
 ```
+
+
+
+Version 22 de Node  
+Se instalan dependencias con:  
+- pnpm i
+
+Para correr:
+- pnpm dev
